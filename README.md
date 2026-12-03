@@ -105,7 +105,6 @@ I am a Vice President of Engineering at Rocket, based in Detroit, Michigan, wher
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="./profile/stats.svg" alt="GitHub Stats"/>
   <img height="180em" src="./profile/top-langs.svg" alt="Top Languages"/>
 </div>
 
